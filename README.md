@@ -1,7 +1,3 @@
-Here's a polished and complete **README.md** for your GitHub repository that documents your **AI-Powered Library Seat Detection System**. It is structured to meet industry standards and includes all the sections you requested — overview, technical track, methodology, hardware setup, success metrics, key features, files, and future scope — while citing your uploaded code and presentation deck.
-
----
-
 # 📚 AI-Powered Library Seat Finder
 
 > A computer-vision-based application that detects real-time room occupancy using YOLOv8 and displays it via an interactive Streamlit dashboard.
